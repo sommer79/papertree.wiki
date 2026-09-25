@@ -61,6 +61,15 @@ Paperless reads these patterns from CLDR through Angular, PaperTree through the
 browser's `Intl` — same source, same result. If the two ever disagree, that is a
 bug worth reporting.
 
+## Where did the sorting in the column headers go?
+
+Into a field above the list, next to the search. On a phone the headers are
+hidden, so sorting was unreachable there; and some columns — tags, for one —
+Paperless cannot sort by at all, so a header that looked clickable was a
+promise the program could not keep. The field offers exactly what the visible
+columns allow: switch a column off under **Spalten** and its sorting goes with
+it.
+
 ## My interface language is not among the five
 
 PaperTree ships German, English, French, Italian and Spanish. Anything else
